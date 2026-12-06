@@ -1,0 +1,10 @@
+## Interface: 30300
+## Title: HoT AutoCraft
+## Notes: Repeats a forge recipe a set number of times and re-adds your catalysts.
+## Author: HoT Addon Workshop
+## Version: 1.0.0
+## SavedVariables: HoTAutoCraftDB
+## X-Category: Utility
+## IconTexture: Interface\Icons\INV_Enchant_Disenchant
+
+HoTAutoCraft.lua
